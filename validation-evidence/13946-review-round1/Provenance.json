@@ -1,0 +1,25 @@
+{
+  "pr": 14349,
+  "issue": 13946,
+  "head": "f1bf7f0a227a93e1c1b7d81524e17a4252dde436",
+  "base": "d4082058064c730085596bfacc96c01a507a3c34",
+  "source_files": [
+    {
+      "path": "src/Apps/DE/EDocumentDE/app/src/XRechnung/ExportXRechnungDocument.Codeunit.al",
+      "sha256": "ba3f7059efb08caeb0c1e27208b5429c8827fac76e40ae9392ca45a58a1c8b60",
+      "git_blob_sha": "db742308f90dce02e51f6aafa7db459115c283f1"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/app/src/ZUGFeRD/ExportZUGFeRDDocument.Codeunit.al",
+      "sha256": "f6caa57ed33997d0bbb1e1f609b91fc38a881267d14a3e7f32824faa8e18bd34",
+      "git_blob_sha": "42a6f38ba0a372bf60e3fbc6898eebed89e2e03a"
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/test/src/EDocDEVATGroupingTests.Codeunit.al",
+      "sha256": "80d649215e8b268c10d3f2c35a1b957824d14d587a378218a7105ec486093202",
+      "git_blob_sha": "e2c7a6901c5d4ca000cde25bdba0e43acc96b7b0"
+    }
+  ],
+  "package_sha256": "d8e296d02b3ffead37f60752dd01ef40d7f004e4573482fdabd8e78c5f910050",
+  "runtime": "ZFX Fix Validation 1.0.0.7; BC 29.1 CRONUS; tested in combined #13946/#13947 source-copy harness"
+}
