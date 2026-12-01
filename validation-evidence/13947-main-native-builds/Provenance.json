@@ -1,0 +1,79 @@
+{
+  "issue": 13947,
+  "prior_pr": 14350,
+  "main_base": "729bec6b3caf51e75321ae2e649fc7f1fc252fcd",
+  "commits": [
+    "94450b5db0e1c648d4e934c5791084bb63a9c000",
+    "acf2222e5089ed067d043d657037f2494a4f37db"
+  ],
+  "source_stages": [
+    {
+      "name": "01-o-rates",
+      "source_parent": "d4082058064c730085596bfacc96c01a507a3c34",
+      "source_commit": "b7a4a9c5c07905f326750e75e69027260ff67f28",
+      "parent": "729bec6b3caf51e75321ae2e649fc7f1fc252fcd",
+      "commit": "94450b5db0e1c648d4e934c5791084bb63a9c000",
+      "test_count": 14,
+      "files": [
+        {
+          "path": "src/Apps/DE/EDocumentDE/app/src/XRechnung/ExportXRechnungDocument.Codeunit.al",
+          "sha256": "a3c0321a56f2abcba893715371ece40128c9f5f2e3352440394ab07e5c6df5ea",
+          "identical_to_original_PR_file": false
+        },
+        {
+          "path": "src/Apps/DE/EDocumentDE/app/src/ZUGFeRD/ExportZUGFeRDDocument.Codeunit.al",
+          "sha256": "973811c0642a3e974682a7a8d34ed8a3491461d09dc8613d11918ae8b9f37c97",
+          "identical_to_original_PR_file": false
+        },
+        {
+          "path": "src/Apps/DE/EDocumentDE/test/src/EDocDEVATRatesTests.Codeunit.al",
+          "sha256": "ea48c2bdc07f031cb912f17b5613f085fd827250cccc76a29bcb053fe275ff97",
+          "identical_to_original_PR_file": true
+        }
+      ],
+      "patch_sha256": "0cb784b4c610118e60ba2f01932dbaaff1d84d96041784a912d7c1eba322207e",
+      "clean_three_way_merge": true,
+      "exact_source_delta_preserved": true,
+      "test_file_identical_to_original": true,
+      "app_compile": "passed",
+      "complete_test_app_compile": "passed",
+      "new_app_diagnostics": 0,
+      "new_test_diagnostics": 0,
+      "regression_file_diagnostics": 0,
+      "runtime_executed_on_main": false
+    },
+    {
+      "name": "02-ubl-exemption",
+      "source_parent": "b7a4a9c5c07905f326750e75e69027260ff67f28",
+      "source_commit": "213df6f3afd5c77957456c65acc704170d45d41d",
+      "parent": "94450b5db0e1c648d4e934c5791084bb63a9c000",
+      "commit": "acf2222e5089ed067d043d657037f2494a4f37db",
+      "test_count": 18,
+      "files": [
+        {
+          "path": "src/Apps/DE/EDocumentDE/app/src/XRechnung/ExportXRechnungDocument.Codeunit.al",
+          "sha256": "c1dd08abe929e489c105d69a406b0dfd0d87b47e2fbdc4bb8eadc00066eb0c32",
+          "identical_to_original_PR_file": false
+        },
+        {
+          "path": "src/Apps/DE/EDocumentDE/test/src/EDocDEVATRatesTests.Codeunit.al",
+          "sha256": "939aa36d3bf0ab3d03a5641a307300b00b90436bdb5171a1567abb5c9ec1a6eb",
+          "identical_to_original_PR_file": true
+        }
+      ],
+      "patch_sha256": "afc2ad48a7dd845778db8e2703fed1479f6b5053891ce611aea66488eb59361c",
+      "clean_three_way_merge": true,
+      "exact_source_delta_preserved": true,
+      "test_file_identical_to_original": true,
+      "app_compile": "passed",
+      "complete_test_app_compile": "passed",
+      "new_app_diagnostics": 0,
+      "new_test_diagnostics": 0,
+      "regression_file_diagnostics": 0,
+      "runtime_executed_on_main": false
+    }
+  ],
+  "evidence_sha256": "20dfe8862f383a2beaae35d23ac17f95c46befab60e3bdadcee69f5ed1341b1c",
+  "runtime": "Preserved BC 29.1 CRONUS evidence; no BC 30 runtime execution claimed.",
+  "scope_approval": "https://github.com/microsoft/BCApps/issues/13947#issuecomment-7311001268"
+}

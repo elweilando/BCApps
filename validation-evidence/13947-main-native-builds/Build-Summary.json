@@ -1,0 +1,60 @@
+{
+  "issue": 13947,
+  "date": "2026-12-01",
+  "target": "main",
+  "base": "729bec6b3caf51e75321ae2e649fc7f1fc252fcd",
+  "head": "acf2222e5089ed067d043d657037f2494a4f37db",
+  "commits": [
+    "94450b5db0e1c648d4e934c5791084bb63a9c000",
+    "acf2222e5089ed067d043d657037f2494a4f37db"
+  ],
+  "artifact": "bcinsider/Sandbox/30.0.58946.0//latest",
+  "platform": "30.0.58872.0",
+  "compiler_extension": "30.0.3098062",
+  "compiler_banner": "Microsoft (R) AL Compiler version 30.0.47.17964",
+  "runtime": ".NET 10.0.15 (workspace-local)",
+  "builds": {
+    "baseline": {
+      "app": {
+        "exit_code": 0,
+        "diagnostic_count": 2,
+        "output_sha256": "5e27f5b3ddd57f3b5e64acf71af9e6c6996a588dbd77203b6ae0274f3a631239"
+      },
+      "test": {
+        "exit_code": 0,
+        "diagnostic_count": 20,
+        "output_sha256": "373f9b1159b23023783996425c55be31f3fe1557eef2ed2547e195629e9ead4f"
+      }
+    },
+    "01-o-rates": {
+      "app": {
+        "exit_code": 0,
+        "diagnostic_count": 2,
+        "output_sha256": "099a8a1ef7f07102ee9c2ddc4ec6b1ec0d846dbe244027e80b8214c02de4a2be"
+      },
+      "test": {
+        "exit_code": 0,
+        "diagnostic_count": 20,
+        "output_sha256": "ccf5c7e84b27e0e39fa8c3ef37019b1d2c4034f4a03f306b178ee0e187c4e25a"
+      }
+    },
+    "02-ubl-exemption": {
+      "app": {
+        "exit_code": 0,
+        "diagnostic_count": 2,
+        "output_sha256": "5e7da3b01db9c470bbc82af1dd2c4c316e7f4cebbcef67af255f6639eade8e7f"
+      },
+      "test": {
+        "exit_code": 0,
+        "diagnostic_count": 20,
+        "output_sha256": "99ef34484be6500f89cee6031f9ecaa092ac80ea4f9a32e9b728e309b7a5d5c0"
+      }
+    }
+  },
+  "historical_runtime_evidence_sha256": "84da08ddce7f17d475f550321055fd4c6fc6a6f2750e6284d81138c814589ca8",
+  "runtime_tests_executed_on_BC30": false,
+  "new_KoSIT_validation": false,
+  "source_and_manifests_unchanged": true,
+  "published": false,
+  "new_diagnostics_both_commits": 0
+}
