@@ -1,0 +1,29 @@
+{
+  "issue": 13946,
+  "prior_pr": 14349,
+  "main_head": "a2b8ae39baafe34de094d325200141bd1470bc53",
+  "main_base": "729bec6b3caf51e75321ae2e649fc7f1fc252fcd",
+  "build_evidence_sha256": "4b08131ba06ff4d81143135ef95903dfcfbc019337e8c932b4626fbfe1d673c3",
+  "source_files": [
+    {
+      "path": "src/Apps/DE/EDocumentDE/app/src/XRechnung/ExportXRechnungDocument.Codeunit.al",
+      "merge": "clean three-way merge",
+      "sha256": "9d26239919c0c98e15fa04665544d1934f55a62b8ec7a218f1142751933cf8b9",
+      "identical_to_tested_PR": false
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/app/src/ZUGFeRD/ExportZUGFeRDDocument.Codeunit.al",
+      "merge": "clean three-way merge",
+      "sha256": "edb8148648c7a0bb040685cfb9c4a0ea6af36a31f2f61ea9c7ff2fa12c94eda0",
+      "identical_to_tested_PR": false
+    },
+    {
+      "path": "src/Apps/DE/EDocumentDE/test/src/EDocDEVATGroupingTests.Codeunit.al",
+      "merge": "new regression test file",
+      "sha256": "80d649215e8b268c10d3f2c35a1b957824d14d587a378218a7105ec486093202",
+      "identical_to_tested_PR": true
+    }
+  ],
+  "backport": "Compilation evidence only; no backport branch or PR published. Submit after main merge.",
+  "runtime": "Historical BC 29.1 CRONUS evidence; no BC 30 or BC 29.2 runtime execution claimed."
+}

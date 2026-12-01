@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-01",
+  "purpose": "Native compilation of the prepared #13946 main and regular 29.x backport changes",
+  "dotnet_runtime": "10.0.15 (workspace-local, official SHA-512 verified)",
+  "targets": {
+    "main": {
+      "base": "729bec6b3caf51e75321ae2e649fc7f1fc252fcd",
+      "commit": "a2b8ae39baafe34de094d325200141bd1470bc53",
+      "branch": "prep/13946-main",
+      "official_artifact": "bcinsider/Sandbox/30.0.58946.0//latest",
+      "compiler_extension_version": "30.0.3098062",
+      "compiler_banner": "Microsoft (R) AL Compiler version 30.0.47.17964",
+      "compiler_sha256": "52a737ddb2bba9584858e2676dbe08cc58e19708642f77059762cfd14c14e835",
+      "official_package_count": 20,
+      "builds": {
+        "baseline-app": {
+          "exit_code": 0,
+          "diagnostics": 2,
+          "sha256": "9f36082bf89d0c66547fa0ade6244770697c39da46cd60496b216d72eb1d7d1a"
+        },
+        "baseline-test": {
+          "exit_code": 0,
+          "diagnostics": 20,
+          "sha256": "ac98b2f78639cfff5cb0d199ae0b9fcec0b3601c792e3daab71a4c65820c189a"
+        },
+        "fixed-app": {
+          "exit_code": 0,
+          "diagnostics": 2,
+          "sha256": "ae170ac51df37c3e6cfcc184722dc950f588ab23ea6573f1618479ea996350ad"
+        },
+        "fixed-test": {
+          "exit_code": 0,
+          "diagnostics": 20,
+          "sha256": "eab047f1aa20e57dda4de68ba6602b1ec5bc93573b0716382e32115e0b79fcc7"
+        }
+      },
+      "new_app_diagnostics": 0,
+      "new_test_diagnostics": 0,
+      "regression_file_diagnostics": 0,
+      "regression_test_count": 57,
+      "source_and_manifests_unchanged": true,
+      "runtime_tests_executed": false
+    },
+    "29.x": {
+      "base": "3bad7a4e5349ac903962ce5df2d7321e00742313",
+      "commit": "f08ec88a516d2d52fb3c4a36cfb354871ffd2a6e",
+      "branch": "prep/13946-29x",
+      "official_artifact": "bcinsider/Sandbox/29.2.59184.0//latest",
+      "compiler_extension_version": "18.1.3128314",
+      "compiler_banner": "Microsoft (R) AL Compiler version 18.1.47.48216",
+      "compiler_sha256": "427ecd190f86468a98e59a881f3843e8952615d0a7a36f58f3d17c29e91945a1",
+      "official_package_count": 19,
+      "builds": {
+        "baseline-app": {
+          "exit_code": 0,
+          "diagnostics": 12,
+          "sha256": "d6cf49822a41b8637e6456be28b15a13557acba78ec10dc262322fd9aca279a3"
+        },
+        "baseline-test": {
+          "exit_code": 0,
+          "diagnostics": 22,
+          "sha256": "5a873cb4fd267c2b583d4278c26c116d6f04b423d4e3954b30e6fe775290807d"
+        },
+        "fixed-app": {
+          "exit_code": 0,
+          "diagnostics": 12,
+          "sha256": "a5acee1d6922c6f115f16b5a2436a8c7346724d4c07cc17362edd08707bc3f6f"
+        },
+        "fixed-test": {
+          "exit_code": 0,
+          "diagnostics": 22,
+          "sha256": "4f08f612d4151a40b3853bbfb83c10998cc4dc64b6b12b9daa5177cf891540bb"
+        }
+      },
+      "new_app_diagnostics": 0,
+      "new_test_diagnostics": 0,
+      "regression_file_diagnostics": 0,
+      "regression_test_count": 57,
+      "source_and_manifests_unchanged": true,
+      "runtime_tests_executed": false
+    }
+  },
+  "runtime_tests_executed": false,
+  "new_kosit_validation": false,
+  "published": false
+}
